@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install PaperVoice</title>
+<meta name="description" content="How to install PaperVoice on an iPhone or iPad with SideStore, AltStore or Xcode, using a free Apple ID.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="/assets/icon-180.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PaperVoice">
+<meta property="og:title" content="Install PaperVoice">
+<meta property="og:description" content="How to install PaperVoice on an iPhone or iPad with SideStore, AltStore or Xcode, using a free Apple ID.">
+<meta property="og:url" content="https://papervoice-app.github.io/install/">
+<meta property="og:image" content="https://papervoice-app.github.io/assets/icon-1024.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Install PaperVoice">
+<meta name="twitter:description" content="How to install PaperVoice on an iPhone or iPad with SideStore, AltStore or Xcode, using a free Apple ID.">
+<meta name="twitter:image" content="https://papervoice-app.github.io/assets/icon-1024.png">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/icon-180.png" alt="" width="32" height="32">PaperVoice</a>
+<nav aria-label="Main"><a href="/install/">Install</a><a href="/privacy/">Privacy</a><a href="https://github.com/papervoice-app/PaperVoice">GitHub</a></nav>
+</div></header>
+<main>
+<div class="wrap narrow prose">
+<h1>Install PaperVoice</h1>
+<p>PaperVoice is not on the App Store. You install it with your own free Apple ID. You need an iPhone or iPad on iOS or iPadOS 26 or later, and a computer for the first install.</p>
+
+<h2>Pick a route</h2>
+<div class="grid" style="margin-bottom:1em">
+<div class="card"><h3>SideStore (recommended)</h3><p>Renews the app on the phone over Wi-Fi, with no computer after the first setup.</p></div>
+<div class="card"><h3>AltStore</h3><p>Renews the app when AltServer runs on a Mac or PC on the same Wi-Fi.</p></div>
+<div class="card"><h3>Mac with Xcode</h3><p>Build the app yourself. A small helper on the Mac can renew it and install new versions.</p></div>
+</div>
+
+<h2>Add the PaperVoice source</h2>
+<p>In SideStore or AltStore, open <strong>Sources</strong>, tap <strong>+</strong>, add this address, then tap <strong>Get</strong> on PaperVoice.</p>
+<div class="codebox"><code id="src">https://github.com/papervoice-app/PaperVoice/releases/latest/download/altstore-source.json</code><button type="button" id="copy">Copy</button></div>
+<p>You can also download <a href="https://github.com/papervoice-app/PaperVoice/releases/latest/download/PaperVoice.ipa">PaperVoice.ipa</a> directly.</p>
+
+<h2>Step-by-step guides</h2>
+<ul>
+<li><a href="https://github.com/papervoice-app/PaperVoice/blob/main/docs/install-mac.md">Install from a Mac</a></li>
+<li><a href="https://github.com/papervoice-app/PaperVoice/blob/main/docs/install-windows.md">Install from Windows</a></li>
+</ul>
+
+<h2>Two steps on the phone</h2>
+<ol>
+<li><strong>Trust your Apple ID.</strong> Open Settings, then General, then VPN &amp; Device Management. Tap your Apple ID and tap <strong>Trust</strong>.</li>
+<li><strong>Turn on Developer Mode</strong> if iOS asks for it. Open Settings, then Privacy &amp; Security, then Developer Mode. Restart the phone and confirm.</li>
+</ol>
+
+<h2>Free Apple ID limits</h2>
+<ul>
+<li>The signature lasts 7 days, so the app must be renewed each week. Your papers, books, highlights and settings stay on the device while it is expired.</li>
+<li>A free account can have 3 sideloaded apps at once, and SideStore counts as one.</li>
+<li>Free accounts cannot sign iCloud entitlements. PaperVoice syncs through a folder you choose in Files instead: Settings, then Choose Sync Folder.</li>
+</ul>
+<p class="muted">Formula explanations, table summaries and on-device questions need Apple Intelligence. Without it, formulas are read symbol by symbol and tables row by row.</p>
+</div>
+<script>
+document.getElementById('copy').addEventListener('click',function(){var b=this,t=document.getElementById('src').textContent;
+function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fallback)}else{fallback()}
+function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('src'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');done()}catch(e){}}});
+</script>
+</main>
+<footer><div class="wrap">
+<span>PaperVoice by Vijay A</span>
+<ul><li><a href="https://github.com/papervoice-app/PaperVoice/blob/main/LICENSE">License</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="https://github.com/papervoice-app/PaperVoice">GitHub</a></li></ul>
+</div></footer>
+</body>
+</html>
