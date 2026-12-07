@@ -30,6 +30,8 @@
 <h1>Install PaperVoice</h1>
 <p>PaperVoice is not on the App Store. You install it with your own free Apple ID. You need an iPhone or iPad on iOS or iPadOS 26 or later, and a computer for the first install.</p>
 
+<p>Using a Mac? <a href="#mac">Install the Mac app</a> directly, with no Apple ID.</p>
+
 <h2>Pick a route</h2>
 <div class="grid" style="margin-bottom:1em">
 <div class="card"><h3>SideStore (recommended)</h3><p>Renews the app on the phone over Wi-Fi, with no computer after the first setup.</p></div>
@@ -41,6 +43,15 @@
 <p>In SideStore or AltStore, open <strong>Sources</strong>, tap <strong>+</strong>, add this address, then tap <strong>Get</strong> on PaperVoice.</p>
 <div class="codebox"><code id="src">https://github.com/papervoice-app/PaperVoice/releases/latest/download/altstore-source.json</code><button type="button" id="copy">Copy</button></div>
 <p>You can also download <a href="https://github.com/papervoice-app/PaperVoice/releases/latest/download/PaperVoice.ipa">PaperVoice.ipa</a> directly.</p>
+
+<h2 id="mac">PaperVoice on the Mac</h2>
+<p>The Mac app needs an Apple Silicon Mac on macOS 26 or later. It is not notarized, so macOS blocks the first launch.</p>
+<ol>
+<li>Download <a href="https://github.com/papervoice-app/PaperVoice/releases/latest/download/PaperVoice-mac.zip">PaperVoice-mac.zip</a>, unzip it and drag PaperVoice into Applications.</li>
+<li>Open it. When macOS blocks it, right-click PaperVoice and choose <strong>Open</strong>, or open System Settings, then Privacy &amp; Security, and click <strong>Open Anyway</strong>.</li>
+<li>Or remove the quarantine flag in Terminal: <code>xattr -dr com.apple.quarantine /Applications/PaperVoice.app</code></li>
+</ol>
+<p>To update, download the new zip, or run <code>make mac</code> from a source checkout. Your library stays in the app's sandbox container. The Mac app does not sync with your phone except through the sync folder you choose in Settings. <a href="https://github.com/papervoice-app/PaperVoice/blob/main/docs/install-mac.md#the-mac-app">Full Mac guide</a></p>
 
 <h2>Step-by-step guides</h2>
 <ul>
